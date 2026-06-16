@@ -1,0 +1,158 @@
+@media screen and (min-width: 451px) and (max-width: 1200px) {
+    nav {
+        display: none;
+    }
+
+    #mobile {
+        display: block;
+        position: fixed;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(10px);
+    }
+
+    .mobile-menu {
+        display: block;
+        width: 100%;
+    }
+
+    .navicon {
+        margin: 24px 0 22px 28px;
+    }
+
+    .menu-links {
+        width: min(320px, 100%);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    #home {
+        width: 100%;
+        min-height: 100svh;
+        height: 100svh;
+        background-position: right center;
+    }
+
+    .name {
+        width: min(82vw, 760px);
+        margin: 0;
+        top: 43svh;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: clamp(3rem, 7vw, 5rem);
+        line-height: 1.05;
+        text-align: center;
+    }
+
+    #profile {
+        margin: calc(100svh + 64px) auto 0;
+        padding: 0 5vw;
+        width: min(100%, 1100px);
+    }
+
+    .profile_text {
+        padding: 56px 0 42px;
+    }
+
+    .profile {
+        gap: 36px;
+    }
+
+    .pic-con {
+        top: 0;
+        flex: 0 1 42%;
+    }
+
+    .pic-con img {
+        width: min(100%, 420px);
+        border-radius: 18px;
+    }
+
+    .edu {
+        flex: 1;
+    }
+
+    .education {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 28px 20px;
+    }
+
+    .edu1 {
+        padding-top: 30px;
+        margin: 0;
+        line-height: 1.65;
+    }
+
+    #skills {
+        padding: 72px 5vw 0;
+    }
+
+    .skills {
+        width: min(100%, 980px);
+        margin: 48px auto 0;
+        gap: 24px;
+    }
+
+    .dev,
+    .lang {
+        width: 100%;
+        min-height: 390px;
+        padding: 28px;
+        border-radius: 24px;
+    }
+
+    .dev h2 {
+        text-align: center;
+    }
+
+    #project {
+        padding: 84px 5vw 0;
+    }
+
+    .p-con {
+        width: min(100%, 760px);
+        min-height: auto;
+        padding: 36px;
+        border-radius: 28px;
+    }
+
+    .p-con img {
+        width: 100%;
+    }
+
+    .contact img {
+        width: 40px;
+        height: 40px;
+    }
+
+    footer {
+        margin: 96px 24px 32px;
+        text-align: center;
+    }
+}
+
+@media screen and (min-width: 451px) and (max-width: 760px) {
+    .profile,
+    .skills {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pic-con,
+    .edu,
+    .dev,
+    .lang {
+        width: 100%;
+    }
+
+    .pic-con {
+        display: flex;
+        justify-content: center;
+    }
+
+    .dev,
+    .lang {
+        min-height: auto;
+    }
+}
